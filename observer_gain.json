@@ -1,0 +1,90 @@
+{
+  "solver": "CLARABEL",
+  "cvxpy_version": "1.9.4",
+  "status": "optimal",
+  "objective": 0.1722902357830148,
+  "design": {
+    "mass_bounds": [
+      1.75,
+      3.25
+    ],
+    "thrust_bounds": [
+      5.5,
+      14.0
+    ],
+    "decay": 0.65,
+    "flow_scale": 1.5,
+    "matrix_floor": 0.08,
+    "decay_margin": 0.035,
+    "initial_mass": 2.3,
+    "initial_flow": 0.0
+  },
+  "slope_bounds": [
+    0.5207100591715976,
+    4.571428571428571
+  ],
+  "P_scaled": [
+    [
+      0.2680464772085018,
+      -0.33383688591654137
+    ],
+    [
+      -0.33383688591654137,
+      0.7319535227914983
+    ]
+  ],
+  "P_physical": [
+    [
+      0.2680464772085018,
+      -0.2225579239443609
+    ],
+    [
+      -0.2225579239443609,
+      0.32531267679622144
+    ]
+  ],
+  "Y_scaled": [
+    [
+      -0.3693245664469251
+    ],
+    [
+      0.05328883349293408
+    ]
+  ],
+  "L_scaled": [
+    -2.979789482953454,
+    -1.2862494391618537
+  ],
+  "L_physical": [
+    -2.979789482953454,
+    -1.9293741587427806
+  ],
+  "checks": {
+    "P_scaled_min_eigenvalue": 0.09349107865405966,
+    "P_physical_min_eigenvalue": 0.07228732242518358,
+    "continuous_vertex_max_eigenvalues_scaled": [
+      -0.03500000002818918,
+      -0.035000000084728575
+    ],
+    "continuous_vertex_max_eigenvalues_physical": [
+      -0.021675800676624675,
+      -0.01559840681169021
+    ],
+    "sampled_vertex_max_eigenvalues_scaled": [
+      -0.0032354190782445495,
+      -0.016453085905347095
+    ],
+    "sampled_vertex_spectral_radii": [
+      0.9845657574043457,
+      0.9863681774531204
+    ],
+    "reconstruction_residuals": [
+      1.6653345369377348e-16,
+      9.019494489765868e-16
+    ],
+    "gain_recovery_residual": 1.5218182408308987e-16,
+    "P_symmetry_residual": 0.0,
+    "P_trace_residual": 0.0,
+    "dt_s": 0.02
+  }
+}
